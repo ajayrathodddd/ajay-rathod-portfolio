@@ -549,7 +549,7 @@ a {
 .projects-grid {
   display: grid;
 
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 
   gap: 22px;
 
@@ -618,9 +618,7 @@ a {
   display: block;
 
   width: 100%;
-  height: 170px;
-
-  border-bottom: 1px solid rgba(148, 163, 184, 0.08);
+  height: 4px;
 
   background:
     radial-gradient(
@@ -684,7 +682,7 @@ a {
 .project-card > span {
   display: inline-block;
 
-  margin: 24px 28px 10px;
+  margin: 20px 24px 8px;
 
   color: #38bdf8;
 
@@ -696,11 +694,11 @@ a {
 }
 
 .project-card h3 {
-  margin: 0 28px 15px;
+  margin: 0 24px 8px;
 
   color: #f8fafc;
 
-  font-size: 23px;
+  font-size: 21px;
 
   line-height: 1.3;
 
@@ -708,13 +706,13 @@ a {
 }
 
 .project-card p {
-  margin: 0 28px 22px;
+  margin: 0 24px 14px;
 
   color: #94a3b8;
 
   font-size: 13px;
 
-  line-height: 1.8;
+  line-height: 1.65;
 }
 
 /* Project feature pills */
@@ -724,13 +722,13 @@ a {
 
   flex-wrap: wrap;
 
-  gap: 7px;
+  gap: 6px;
 
-  margin: 0 28px 22px;
+  margin: 0 24px 14px;
 }
 
 .project-highlights span {
-  padding: 6px 9px;
+  padding: 4px 8px;
 
   border: 1px solid rgba(56, 189, 248, 0.16);
 
@@ -754,9 +752,9 @@ a {
 /* Technology */
 
 .tech {
-  margin: auto 28px 0;
+  margin: auto 24px 0;
 
-  padding-top: 18px;
+  padding-top: 12px;
 
   border-top: 1px solid rgba(148, 163, 184, 0.08);
 
@@ -764,7 +762,7 @@ a {
 
   font-size: 11px;
 
-  line-height: 1.8;
+  line-height: 1.5;
 }
 
 /* Project buttons */
@@ -774,9 +772,9 @@ a {
 
   align-items: center;
 
-  gap: 10px;
+  gap: 8px;
 
-  margin: 24px 28px 28px;
+  margin: 16px 24px 20px;
 }
 
 .project-link {
@@ -787,7 +785,7 @@ a {
 
   flex: 1;
 
-  min-height: 38px;
+  min-height: 36px;
 
   padding: 9px 12px;
 
@@ -1040,24 +1038,6 @@ a {
   font-size: 14px;
 }
 
-.education-card span {
-  display: inline-block;
-
-  margin-top: 15px;
-
-  padding: 6px 11px;
-
-  border: 1px solid rgba(34, 197, 94, 0.2);
-
-  border-radius: 20px;
-
-  background: rgba(34, 197, 94, 0.05);
-
-  color: #86efac;
-
-  font-size: 11px;
-}
-
 /* =========================================================
    CONTACT
 ========================================================= */
@@ -1296,10 +1276,6 @@ footer a:hover {
     grid-column: span 1;
   }
 
-  .project-card::before {
-    height: 155px;
-  }
-
   .project-card h3 {
     font-size: 22px;
   }
@@ -1314,16 +1290,10 @@ footer a:hover {
     font-size: 10px;
   }
 
-  .project-actions {
-    flex-direction: column;
-
-    align-items: stretch;
-
-    gap: 10px;
-  }
-
   .project-link {
-    width: 100%;
+    min-width: 0;
+    padding: 8px 6px;
+    font-size: 10px;
   }
 
   .resume-section {
@@ -1420,9 +1390,6 @@ footer a:hover {
     margin-right: 20px;
   }
 
-  .project-card::before {
-    height: 140px;
-  }
 }
 
 /* Small usability improvements */

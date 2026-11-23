@@ -1,38 +1,55 @@
 const projects = [
   {
     number: "01",
+    category: "AI HEALTH PLATFORM",
+    title: "AI-Powered Smart HealthGuard",
+    description:
+      "Educational medicine platform with medicine information, OCR scanning, risk insights, AI assistance, and voice explanations.",
+    highlights: [
+      "Medicine Info",
+      "OCR Scanner",
+      "Risk Insights",
+      "AI Assistant",
+      "Voice Support",
+    ],
+    tech: "React.js · Python · FastAPI · MongoDB · OCR · Machine Learning",
+    github: "https://github.com/ajayrathodddd/smart-healthguard",
+    demo: "https://smart-healthguard-frontend.onrender.com/",
+  },
+  {
+    number: "02",
     category: "AI PLATFORM",
     title: "AI CareerPilot",
     description:
-      "An AI-powered career platform that helps users analyze resumes, identify skill gaps, match with suitable jobs, build learning roadmaps, and prepare for technical interviews.",
+      "AI career platform for resume analysis, job matching, skill-gap insights, learning roadmaps, and interview preparation.",
     highlights: [
       "Resume Analysis",
       "Job Matching",
-      "Skill Gap Analysis",
+      "Skill Gaps",
       "Learning Roadmap",
-      "Interview Preparation",
+      "Interview Prep",
     ],
-    tech: "React.js · Node.js · Express.js · MongoDB · Generative AI",
+    tech: "React.js · Tailwind CSS · Python · FastAPI · AI Integration",
     github: "https://github.com/ajayrathodddd/AI-CareerPilot",
     demo: "https://ai-careerpilot-ochre.vercel.app/",
   },
   {
-    number: "02",
+    number: "03",
     category: "E-COMMERCE",
     title: "Rathod E-Commerce Platform",
     description:
-      "A full-stack e-commerce platform with product browsing, cart management, checkout workflows, authentication, and order management.",
+      "Full-stack online store with product browsing, cart, checkout, authentication, and order management.",
     highlights: ["Product Catalog", "Shopping Cart", "Checkout", "Orders"],
     tech: "React.js · Django · Redux · REST APIs · SQLite",
     github: "https://github.com/ajayrathodddd/rathod-ecommerce-platform",
     demo: "https://rathod-ecommerce-frontend.onrender.com/login",
   },
   {
-    number: "03",
+    number: "04",
     category: "SOCIAL PLATFORM",
     title: "Social Media App",
     description:
-      "A full-stack social media application with user profiles, posts, likes, comments, sharing, and real-time features.",
+      "Full-stack social platform with user profiles, posts, likes, comments, sharing, and real-time features.",
     highlights: ["User Profiles", "Posts", "Likes", "Comments", "Sharing"],
     tech: "React.js · Node.js · Express.js · MongoDB · Socket.IO",
     github: "https://github.com/ajayrathodddd/Social-Media-App",
@@ -90,9 +107,10 @@ const skillGroups = [
     title: "Frontend",
     skills: "HTML5 · CSS3 · JavaScript · React.js · Bootstrap · Tailwind CSS",
   },
+
   {
     title: "Backend",
-    skills: "Node.js · Express.js · REST APIs",
+    skills: "Node.js · Express.js · Python · FastAPI · REST APIs",
   },
   {
     title: "Database",
@@ -151,7 +169,7 @@ function App() {
           </div>
 
           <p className="hero-small">
-            ✦ Full-Stack Developer | AI-Focused Software Developer
+            Full-Stack Developer | AI Application Developer
           </p>
 
           <h1>
@@ -163,15 +181,15 @@ function App() {
           </h1>
 
           <p className="hero-description">
-            I&apos;m Ajay Ravi Rathod, a Computer Science &amp; Engineering
-            student and Full-Stack Developer focused on building practical web
-            applications and AI-powered software using React.js, Node.js,
-            Python, FastAPI, MongoDB, and modern AI technologies.
+            I&apos;m Ajay Rathod, a Full-Stack Developer specializing in
+            practical web applications and AI-powered solutions. My work spans
+            React.js, Node.js, Python, FastAPI, MongoDB, and modern AI
+            technologies.
           </p>
 
           <div className="hero-buttons">
             <a href="#projects" className="primary-btn">
-              View My Projects →
+              View My Projects
             </a>
             <a href="#contact" className="secondary-btn">
               Contact Me
@@ -221,17 +239,18 @@ function App() {
                 <span className="green">&quot;Full-Stack Developer&quot;</span>,
               </p>
               <p className="indent">
-                focus: <span className="green">&quot;AI Applications&quot;</span>,
+                focus:{" "}
+                <span className="green">&quot;AI Applications&quot;</span>,
               </p>
               <p className="indent">
                 stack: [<span className="green">&quot;React&quot;</span>,{" "}
                 <span className="green">&quot;Node.js&quot;</span>,{" "}
+                <span className="green">&quot;Python&quot;</span>,{" "}
+                <span className="green">&quot;FastAPI&quot;</span>,{" "}
                 <span className="green">&quot;MongoDB&quot;</span>]
               </p>
               <p>{"}"}</p>
-              <p className="code-comment">
-                // Building real-world software 🚀
-              </p>
+              <p className="code-comment">// Building real-world software</p>
             </div>
           </div>
           <div className="floating-icon" aria-hidden="true">
@@ -301,7 +320,7 @@ function App() {
                   rel="noopener noreferrer"
                   className="project-link"
                 >
-                  View GitHub →
+                  View GitHub
                 </a>
                 <a
                   href={project.demo}
@@ -309,7 +328,7 @@ function App() {
                   rel="noopener noreferrer"
                   className="project-link"
                 >
-                  Live Demo →
+                  Live Demo
                 </a>
               </div>
             </article>
@@ -362,7 +381,7 @@ function App() {
                 rel="noopener noreferrer"
                 className="project-link"
               >
-                View Certificate →
+                View Certificate
               </a>
             </article>
           ))}
@@ -380,7 +399,6 @@ function App() {
           </p>
           <p>Visvesvaraya Technological University (VTU)</p>
           <p>Bengaluru, Karnataka, India</p>
-          <span>Currently Pursuing</span>
         </div>
       </section>
 
@@ -389,11 +407,11 @@ function App() {
         <p className="section-label">07 — CONTACT</p>
         <h2>Let&apos;s build something useful.</h2>
         <p>
-          I&apos;m interested in full-stack development, AI-powered applications,
-          and software development opportunities.
+          I&apos;m interested in full-stack development, AI-powered
+          applications, and software development opportunities.
         </p>
         <a href="mailto:ajayrathodddd1@gmail.com" className="primary-btn">
-          Email Me →
+          Email Me
         </a>
       </section>
 

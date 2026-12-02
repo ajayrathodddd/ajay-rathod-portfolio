@@ -21,7 +21,7 @@ const projects = [
     category: "AI PLATFORM",
     title: "AI CareerPilot",
     description:
-      "AI career platform for resume analysis, job matching, skill-gap insights, learning roadmaps, and interview preparation.",
+      "AI-powered career development platform that helps users analyze resumes, match jobs, identify skill gaps, generate personalized learning roadmaps, and prepare for interviews.",
     highlights: [
       "Resume Analysis",
       "Job Matching",
@@ -29,7 +29,7 @@ const projects = [
       "Learning Roadmap",
       "Interview Prep",
     ],
-    tech: "React.js · Tailwind CSS · Python · FastAPI · AI Integration",
+    tech: "React.js · Node.js · Express.js · MongoDB · Tailwind CSS · AI Integration",
     github: "https://github.com/ajayrathodddd/AI-CareerPilot",
     demo: "https://ai-careerpilot-ochre.vercel.app/",
   },
@@ -38,9 +38,9 @@ const projects = [
     category: "E-COMMERCE",
     title: "Rathod E-Commerce Platform",
     description:
-      "Full-stack online store with product browsing, cart, checkout, authentication, and order management.",
+      "Full-stack MERN e-commerce application with product browsing, user authentication, shopping cart, checkout, order management, and admin functionality",
     highlights: ["Product Catalog", "Shopping Cart", "Checkout", "Orders"],
-    tech: "React.js · Django · Redux · REST APIs · SQLite",
+    tech: "React.js · Node.js · Express.js · MongoDB · Mongoose · Redux · REST APIs",
     github: "https://github.com/ajayrathodddd/rathod-ecommerce-platform",
     demo: "https://rathod-ecommerce-frontend.onrender.com/login",
   },
